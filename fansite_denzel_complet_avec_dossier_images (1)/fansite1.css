@@ -1,0 +1,181 @@
+
+/* Réglages généraux */
+* {
+    box-sizing: border-box;
+}
+
+/* Corps de la page */
+body {
+    margin: 0;
+    background: #111;
+    color: #f3f3f3;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* En-tête */
+header {
+    background: #1b1b1b;
+    padding: 28px 5%;
+    border-bottom: 3px solid #d62828;
+}
+
+/* Titre principal */
+header h1 {
+    margin: 0;
+    color: #e63946;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+/* Texte dans l'en-tête */
+header p {
+    margin: 4px 0 18px;
+    color: #ccc;
+}
+
+/* Menu de navigation */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Liens du menu et boutons */
+nav a,
+.button {
+    display: inline-block;
+    background: #d62828;
+    color: white;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Effet lorsque la souris passe sur un bouton */
+nav a:hover,
+.button:hover,
+button:hover {
+    background: #a4161a;
+}
+
+/* Contenu principal */
+main {
+    width: min(1100px, 90%);
+    margin: 35px auto;
+}
+
+/* Sections */
+section {
+    background: #1b1b1b;
+    margin: 22px 0;
+    padding: 24px;
+    border-radius: 10px;
+}
+
+/* Titres des sections */
+h2 {
+    color: #ff5a5f;
+    margin-top: 0;
+}
+
+/* Tous les liens */
+a {
+    color: #ff777b;
+}
+
+/* Grille des albums */
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+}
+
+/* Carte d'un album */
+.album {
+    background: #292929;
+    padding: 14px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Images des albums */
+.album img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Titres des albums */
+.album h3 {
+    font-size: 1rem;
+}
+
+/* Liste des albums */
+.discography li {
+    padding: 8px 0;
+}
+
+/* Emplacement des photos dans la galerie */
+.gallery-placeholder {
+    border: 2px dashed #777;
+    padding: 55px;
+    text-align: center;
+    color: #bbb;
+    border-radius: 8px;
+}
+
+/* Formulaire de contact */
+form {
+    display: grid;
+    gap: 10px;
+}
+
+/* Champs du formulaire */
+input,
+textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #777;
+    background: #292929;
+    color: white;
+}
+
+/* Bouton Envoyer */
+button {
+    background: #d62828;
+    color: white;
+    border: 0;
+    padding: 11px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    width: max-content;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    background: #1b1b1b;
+    color: #aaa;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* Adaptation aux écrans de téléphone */
+@media (max-width: 600px) {
+
+    header {
+        padding: 22px 5%;
+    }
+
+    nav a {
+        font-size: .9rem;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+}
