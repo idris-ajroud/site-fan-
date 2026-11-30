@@ -6,12 +6,29 @@
     <title>Fan Site 2026 - Accueil</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="accueil-page">
 
     <header>
         <nav class="barre-menu" aria-label="Navigation principale">
-            <a href="index.html">MENU</a>
-            <span class="texte-recherche">RECHERCHE</span>
+            <a class="menu-titre" href="index.html"><span class="menu-icone" aria-hidden="true"></span> MENU</a>
+            <details class="recherche">
+                <summary><span class="loupe" aria-hidden="true"></span> Rechercher une page...</summary>
+                <div class="resultats-recherche">
+                    <p>Messi</p>
+                    <a href="messi.html">Présentation</a>
+                    <a href="messi-actualite.html">Actualité</a>
+                    <a href="messi-realisations.html">Réalisations</a>
+                    <a href="messi-evenements.html">Événements</a>
+                    <a href="messi-photos-videos.html">Photos et vidéos</a>
+                    <a href="messi-liens.html">Liens utiles</a>
+                    <a href="messi-contact.html">Contact</a>
+                    <p>Michael Jackson</p>
+                    <a href="fansite3.html">Biographie</a>
+                    <a href="fansite3.html#albums">Albums</a>
+                    <a href="fansite3.html#reseaux-sociaux">Réseaux sociaux</a>
+                    <p>Denzel Curry — bientôt disponible</p>
+                </div>
+            </details>
         </nav>
     </header>
 
@@ -19,25 +36,27 @@
         <section class="galerie" aria-label="Choisir une personnalité">
 
             <a href="messi.html" class="personne messi">
-                <img src="assets/messi.jpg" alt="Lionel Messi ">
+                <img src="assets/messi.jpg" alt="Lionel Messi portant le maillot numéro 10">
                 <h1>MESSI</h1>
             </a>
 
-            <div class="personne michael" title="">
-                <img src="assets/michael-jackson.jpg" alt="Michael Jackson ">
+            <a href="fansite3.html" class="personne michael">
+                <img src="assets/michael-jackson.jpg" alt="Michael Jackson avec un chapeau blanc">
                 <h2>MICHAEL<br>JACKSON</h2>
-            </div>
+            </a>
 
-            <div class="personne curry" title="">
-                <img src="assets/denzel-curry.jpg" alt="Denzel Curry ">
+            <div class="personne curry" title="Page prévue pour un camarade">
+                <img src="assets/denzel-curry.jpg" alt="Denzel Curry accroupi devant un fond rouge">
                 <h2>DENZEL<br>CURRY</h2>
             </div>
 
         </section>
     </main>
 
-    <footer>
-        <p>FAN SITE 2026</p>
+    <footer class="pied-accueil">
+        <div><p class="pied-marque">FAN SITE <span>2026</span></p><small>Projet web · La Plateforme</small></div>
+        <nav aria-label="Liens de pied de page"><a href="messi.html">Lionel Messi</a><a href="fansite3.html">Michael Jackson</a><span>Denzel Curry</span></nav>
+        <small>Site de fans non officiel</small>
     </footer>
 
 </body>

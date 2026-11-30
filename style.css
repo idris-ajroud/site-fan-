@@ -1,4 +1,4 @@
-/* PAGE D'ACCUEIL :*/
+/* PAGE D'ACCUEIL : HTML + CSS UNIQUEMENT */
 
 * {
     box-sizing: border-box;
@@ -107,7 +107,7 @@ footer p {
     letter-spacing: 1px;
 }
 
-/* Affichage sur telephone */
+/* Affichage sur téléphone */
 @media (max-width: 600px) {
     .barre-menu {
         font-size: 19px;
@@ -135,7 +135,8 @@ footer p {
 }
 
 /* ==========================================================
-   PAGES MESSI
+   PAGES MESSI : cette partie a ete creee uniquement pour Messi.
+   Tout reste en HTML et CSS, sans JavaScript.
    ========================================================== */
 body.messi-page {
     min-height: 100vh;
@@ -218,3 +219,43 @@ body.messi-page {
 .messi-page .infos-messi { margin-top: 25px; }
 .messi-page .date-info { color: #ead3ee; font-size: 14px; font-weight: bold; }
 .messi-page .source-info { font-size: 14px; }
+
+
+/* Nouveau menu et pied de page de l'accueil */
+.accueil-page { min-height: 100vh; display: flex; flex-direction: column; font-family: Arial, sans-serif; }
+.accueil-page header { height: auto; background: #29232c; border-bottom: 1px solid #4a414c; position: relative; z-index: 5; }
+.accueil-page .barre-menu { min-height: 68px; gap: 18px; padding: 10px 5%; }
+.menu-titre { display: flex; align-items: center; gap: 12px; font-size: 17px; font-weight: 800; letter-spacing: 3px; }
+.menu-icone { width: 21px; height: 15px; border-top: 2px solid; border-bottom: 2px solid; position: relative; }
+.menu-icone::after { content: ''; position: absolute; left: 0; right: 0; top: 5px; border-top: 2px solid; }
+.accueil-page .menu-titre:hover { color: #b5e1f5; }
+.recherche { position: relative; width: min(310px, 56%); font: 14px Arial, sans-serif; letter-spacing: normal; }
+.recherche summary { list-style: none; display: flex; align-items: center; gap: 12px; border: 1px solid #6f6572; border-radius: 7px; padding: 12px 15px; background: #fff; color: #39343c; cursor: pointer; }
+.recherche summary::-webkit-details-marker { display: none; }
+.loupe { flex: 0 0 12px; width: 12px; height: 12px; border: 2px solid currentColor; border-radius: 50%; position: relative; margin-right: 3px; }
+.loupe::after { content: ''; position: absolute; width: 6px; height: 2px; background: currentColor; right: -5px; bottom: -3px; transform: rotate(45deg); }
+.resultats-recherche { position: absolute; top: calc(100% + 8px); right: 0; width: max(100%, 235px); max-height: min(65vh, 440px); overflow: auto; padding: 10px; background: #29232c; border: 1px solid #625768; border-radius: 8px; box-shadow: 0 10px 25px #0006; }
+.resultats-recherche p { margin: 9px 8px 4px; color: #b5e1f5; font-size: 12px; font-weight: bold; }
+.resultats-recherche a { display: block; padding: 9px 10px; border-radius: 4px; }
+.resultats-recherche a:hover, .resultats-recherche a:focus-visible { background: #4c4052; }
+.accueil-page main { flex: 1; display: flex; }
+.accueil-page .galerie { flex: 1; height: auto; min-height: 400px; }
+.accueil-page .personne { min-height: 400px; }
+.accueil-page .personne img { position: absolute; inset: 0; }
+.accueil-page footer { height: auto; min-height: 100px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 30px; padding: 20px 5%; background: #29232c; border-top: 1px solid #504554; }
+.pied-accueil .pied-marque { font-size: 19px; font-weight: bold; letter-spacing: 2px; margin-bottom: 5px; }
+.pied-marque span { color: #b5e1f5; }
+.pied-accueil small { color: #c7beca; font-size: 12px; }
+.pied-accueil nav { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+.pied-accueil nav a { color: white; text-decoration: none; font-size: 14px; }
+.pied-accueil nav a:hover { text-decoration: underline; }
+.pied-accueil nav span { color: #c7beca; font-size: 14px; }
+.accueil-page a:focus-visible, .recherche summary:focus-visible { outline: 2px solid #b5e1f5; outline-offset: 4px; }
+@media (max-width:600px) {
+    .accueil-page .barre-menu { padding: 10px 4%; gap: 12px; }
+    .menu-titre { font-size: 15px; letter-spacing: 1px; gap: 8px; }
+    .recherche summary { padding: 11px 9px; font-size: 12px; }
+    .accueil-page .personne { min-height: 300px; }
+    .accueil-page footer { justify-content: flex-start; }
+    .pied-accueil > div { width: 100%; }
+}

@@ -3,57 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Présentation de Lionel Messi - Fan Site 2026</title>
+    <meta name="description" content="Découvrez le parcours et le palmarès de Lionel Messi.">
+    <title>Lionel Messi - Présentation | Fan Site 2026</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="messi.css">
 </head>
 <body class="messi-page">
     <header>
-        <div class="conteneur messi-entete">
-            <a class="marque" href="index.html">FAN SITE 2026</a>
-            <nav aria-label="Navigation Messi"><ul>
-  <li><a href="messi.html" class="actif" aria-current="page">Présentation</a></li>
-  <li><a href="messi-actualite.html">Actualité</a></li>
-</ul></nav>
-        </div>
-    </header>
+<div class="conteneur messi-entete"><a class="marque" href="index.html">FAN SITE 2026</a><nav aria-label="Navigation Messi"><ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="messi.html" class="actif" aria-current="page">Présentation</a></li>
+    <li><a href="messi-actualite.html">Actualité</a></li>
+    <li><a href="messi-realisations.html">Réalisations</a></li>
+    <li><a href="messi-evenements.html">Événements</a></li>
+    <li><a href="messi-photos-videos.html">Photos et vidéos</a></li>
+    <li><a href="messi-liens.html">Liens</a></li>
+    <li><a href="messi-contact.html">Contact</a></li>
+</ul></nav></div>
+</header>
     <main>
-        <section class="banniere">
-            <div class="conteneur">
-                <h1>Lionel Messi</h1>
-                <p>Bienvenue sur ma page de fan consacrée à Lionel Messi.</p>
-                <a class="bouton" href="messi-actualite.html">Voir son actualité</a>
+        <section class="hero-messi">
+            <div class="conteneur hero-interieur">
+                <div>
+                    <p class="surtitre">Football · Argentine</p>
+                    <h1>Lionel<br><span>Messi</span></h1>
+                    <p class="accroche">Le numéro 10 qui a marqué l’histoire du football.</p>
+                    <a class="bouton" href="messi-actualite.html">Voir son actualité →</a>
+                </div>
+                <img src="assets/messi.jpg" alt="Lionel Messi portant le maillot numéro 10">
             </div>
         </section>
+        <section class="conteneur chiffres" aria-label="Chiffres clés de sa carrière">
+            <article><strong>8</strong><p>Ballons d’Or</p></article>
+            <article><strong>4</strong><p>Ligues des champions</p></article>
+            <article><strong>1</strong><p>Coupe du monde</p></article>
+            <article><strong>2</strong><p>Copa América</p></article>
+        </section>
         <section class="section">
+            <div class="conteneur bio">
+                <div>
+                    <p class="surtitre">01 / Présentation</p>
+                    <h2>Qui est Lionel Messi ?</h2>
+                    <p>Lionel Andrés Messi est né le 24 juin 1987 à Rosario, en Argentine. Passionné de football depuis son enfance, il rejoint le centre de formation du FC Barcelone à l’âge de 13 ans.</p>
+                    <p>Il devient l’un des meilleurs joueurs de sa génération grâce à ses dribbles, son pied gauche et sa vision du jeu. Après avoir marqué l’histoire du Barça, il rejoint le PSG puis l’Inter Miami.</p>
+                    <p>En 2022, il réalise l’un de ses plus grands rêves : remporter la Coupe du monde avec l’Argentine.</p>
+                </div>
+                <aside class="carte fiche">
+                    <h3>Carte d’identité</h3>
+                    <dl>
+                        <dt>Nom complet</dt><dd>Lionel Andrés Messi</dd>
+                        <dt>Naissance</dt><dd>24 juin 1987</dd>
+                        <dt>Nationalité</dt><dd>Argentine</dd>
+                        <dt>Poste</dt><dd>Attaquant</dd>
+                        <dt>Club</dt><dd>Inter Miami CF</dd>
+                        <dt>Numéro</dt><dd>10</dd>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+        <section class="section fond-section">
             <div class="conteneur">
-                <h2>Présentation</h2>
-                <p>Lionel Andrés Messi est un footballeur argentin, né le 24 juin 1987 à Rosario, en Argentine. Il est surtout connu pour ses dribbles, sa vision du jeu et sa précision devant le but.</p>
-                <p>Il a marqué l’histoire du FC Barcelone avant de jouer au Paris Saint-Germain puis à l’Inter Miami. Il est aussi devenu champion du monde avec l’Argentine en 2022.</p>
-                <div class="grille infos-messi">
-                    <article class="carte">
-                        <h3>Son parcours</h3>
-                        <p>FC Barcelone, Paris Saint-Germain et Inter Miami : trois clubs importants dans sa carrière.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Son style de jeu</h3>
-                        <p>Messi est connu pour sa technique, sa vitesse d'exécution et ses passes décisives.</p>
-                    </article>
-                    <article class="carte">
-                        <h3>Pourquoi j’ai choisi Messi</h3>
-                        <p>Je l’ai choisi car il m’impressionne par son talent, son parcours et tout ce qu’il a gagné.</p>
-                    </article>
+                <p class="surtitre">02 / Carrière</p>
+                <h2>Les clubs de Messi</h2>
+                <div class="grille parcours">
+                    <article class="carte barca"><span class="periode">2004 – 2021</span><h3>FC Barcelone</h3><p>Il devient une légende du club, remporte quatre Ligues des champions et dix championnats d’Espagne.</p></article>
+                    <article class="carte psg"><span class="periode">2021 – 2023</span><h3>Paris Saint-Germain</h3><p>Il découvre la Ligue 1 et gagne deux titres de champion de France.</p></article>
+                    <article class="carte miami"><span class="periode">Depuis 2023</span><h3>Inter Miami</h3><p>Il rejoint la MLS et remporte notamment la Leagues Cup en 2023 et la MLS Cup en 2025.</p></article>
                 </div>
             </div>
         </section>
-    </main>
-    <footer>
-        <div class="conteneur">
-            <nav class="pied-navigation" aria-label="Navigation pied de page"><ul>
-  <li><a href="messi.html" class="actif" aria-current="page">Présentation</a></li>
-  <li><a href="messi-actualite.html">Actualité</a></li>
-</ul></nav>
-            <p><a href="index.html">Retour à l’accueil</a> · FAN SITE 2026</p>
-        </div>
-    </footer>
+        <section class="section">
+            <div class="conteneur bio">
+                <div><p class="surtitre">03 / Mon avis</p><h2>Pourquoi j’ai choisi Messi</h2><p>J’ai choisi Messi parce que son style de jeu est unique. Il est capable de faire la différence avec un dribble, une passe ou un but. Son parcours et sa persévérance sont aussi une source de motivation pour moi.</p></div>
+                <article class="carte"><h3>Pour en savoir plus</h3><p>Retrouve ses dernières performances et les événements importants de sa saison.</p><a class="bouton" href="messi-actualite.html">Découvrir l’actualité →</a></article>
+            </div>
+        </section>
+    <section class="section fond-section"><div class="conteneur"><h2>Découvrir toutes les rubriques</h2><div class="grille"><article class="carte"><h3>Actualité</h3><p>Les nouvelles et performances de Messi.</p><a href="messi-actualite.html">Découvrir →</a></article><article class="carte"><h3>Réalisations</h3><p>Ses titres, ses Ballons d’Or et ses records.</p><a href="messi-realisations.html">Découvrir →</a></article><article class="carte"><h3>Événements</h3><p>Les dates marquantes et les calendriers.</p><a href="messi-evenements.html">Découvrir →</a></article><article class="carte"><h3>Photos et vidéos</h3><p>Des images et des moments de football.</p><a href="messi-photos-videos.html">Découvrir →</a></article><article class="carte"><h3>Liens utiles</h3><p>Ses réseaux et les sites de référence.</p><a href="messi-liens.html">Découvrir →</a></article><article class="carte"><h3>Contact</h3><p>Un formulaire pour les fans.</p><a href="messi-contact.html">Découvrir →</a></article></div></div></section>
+</main>
+    <footer><div class="conteneur"><div class="pied-titre">FAN SITE <span>2026</span><small>Lionel Messi · Football</small></div><nav class="pied-navigation" aria-label="Navigation de pied de page"><ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="messi.html" class="actif" aria-current="page">Présentation</a></li>
+    <li><a href="messi-actualite.html">Actualité</a></li>
+    <li><a href="messi-realisations.html">Réalisations</a></li>
+    <li><a href="messi-evenements.html">Événements</a></li>
+    <li><a href="messi-photos-videos.html">Photos et vidéos</a></li>
+    <li><a href="messi-liens.html">Liens</a></li>
+    <li><a href="messi-contact.html">Contact</a></li>
+</ul></nav><p>FAN SITE 2026 · Site de fan non officiel</p></div></footer>
 </body>
 </html>
